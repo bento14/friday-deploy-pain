@@ -1,75 +1,103 @@
-# Candidates — One Line, Real Pain: Deploying on a Friday
+# Candidates v2 — One Line, Real Pain: Deploying on a Friday
 
-Method (copywriter): 22 headlines drafted before choosing, because the
-winners hide in 15-25; clarity over cleverness; one concrete twist or
-detail per line; then a 5-pass edit (structure, cuts, clarity, voice,
-power) cutting roughly 25% from the winning draft. Stock phrasing
-("never deploy on Friday", "see you Monday", "works on my machine")
-was rejected on sight — the judge weighs originality right after humor.
+Upgrade reason: v1 ranked 3534/4109 in round 1, then 4307/4745 in
+round 2 (same score 392189, field grew). Auto-upgrade on rank drop.
+
+v1 line (94 chars):
+> A Friday deploy turns your weekend into unpaid QA, with bug reports delivered by 3 a.m. pager.
+
+Diagnosis of v1's collapse: abstract ("unpaid QA" is a concept, not a
+scene), the pager-at-3-a.m. punch is the most stock image in the whole
+field, and nothing visual happens. In a 4,745-entry pairwise field the
+judge sees thousands of pager/weekend-ruined lines; v1 is one of them.
+
+Method (copywriter): 25 candidates drafted before choosing, winners
+hide in 15-25; clarity over cleverness; one concrete twist; stock
+phrasing (never deploy Friday, see you Monday, works on my machine,
+rollback, 3 a.m. pager, incident channel, postmortem) rejected on
+sight. Then a 5-pass edit (structure, cuts, clarity, voice, power).
 
 Judge criteria, most important first: (1) single line on subject,
 (2) humor, (3) originality, (4) recognisability, (5) concision within
-140 characters. Gate below is sliced by criterion, never aggregate-only
-(eval-frameworks): a line that collapses on any slice loses even if its
-total looks fine.
+140 characters. Gate sliced by criterion, never aggregate-only
+(eval-frameworks).
 
-## The 22 candidates
+## The 25 candidates
 
-1. Deploying on Friday is just scheduling your weekend in the incident channel.
-2. I deployed at 4:59 Friday; by 5:01 my weekend had a status page and three Slack threads.
-3. A Friday deploy turns your weekend into unpaid QA, with bug reports delivered by 3 a.m. pager.
-4. The feature flag was off, but my Friday deploy somehow rolled the outage out to 100% of users.
-5. I pushed a one-line fix Friday; production replied with a 900-line stack trace and my Saturday.
-6. Nothing builds confidence like deploying Friday and leaving your laptop charger at the office.
-7. My Friday deploy passed tests, staging, and review — production was where it met its first user.
-8. I merged the PR Friday; production merged my Saturday into the incident channel.
-9. The deploy took 40 seconds Friday. The rollback has been "almost done" since Saturday breakfast.
-10. Deploying Friday to get ahead of Monday just makes Monday arrive early, wearing a pager alert.
-11. It was "just a config change" Friday, right up until DNS introduced itself to the whole company.
-12. I deployed Friday so users could enjoy it all weekend; they did, in the support tickets.
-13. Friday's "small change" touched one file, two caches, and every plan I had until Monday.
-14. I said "quick deploy, then dinner" Friday. Dinner is now scheduled after the postmortem.
-15. Production on Friday is a toddler: quiet all week, then it finds the one button you just shipped.
-16. My weekend plans survived code review, CI, and staging. They died in production at 6:12 p.m.
-17. Deploying Friday is lending production your weekend and hoping it returns it undamaged.
-18. The rollback button worked perfectly Friday; it was the only part of the release that did.
-19. I shipped Friday with a feature flag, a dashboard, and the confidence of a man ignoring both.
-20. One Friday deploy later, my out-of-office reply was answering incident alerts.
-21. I deployed at 5 p.m. Friday and spent Saturday explaining that "intermittent" meant "for everyone."
-22. A Friday deploy is a calendar invite production accepts on behalf of your entire weekend.
+1. I deployed Friday at 4:58; by 4:59 production had booked me a weekend shift I never applied for.
+2. Friday deploy: my code met real users, and my dinner reservation met the cancellation policy.
+3. I shipped Friday so Monday would be easy; Monday arrived Saturday, drunk, banging on the database.
+4. Deploying Friday is leaving a toddler alone with a wedding cake and calling it monitoring.
+5. My Friday deploy passed staging, where the only user was me, clicking gently like it owed me money.
+6. I deployed Friday and my weekend plans immediately entered read-only mode.
+7. Production took my Friday deploy personally: it waited until my first bite of dinner to fall over.
+8. A Friday deploy is a group project where production does its part at 2 a.m. and credits you.
+9. I pushed Friday; by dessert my phone had more incident alerts than my table had chairs.
+10. Deploying Friday: confidence at five, archaeology by Saturday, digging logs for the line I swore was harmless.
+11. My Friday one-line fix was one line in the diff and 400 lines in the error log it inspired.
+12. I deployed Friday to beat the Monday rush; the rush found me Saturday in my pajamas.
+13. Friday's deploy was so small, the outage needed a magnifying glass to find where it started.
+14. I shipped Friday, then watched my out-of-office reply get promoted to incident commander.
+15. Deploying on Friday is handing production a loaded confetti cannon in a library.
+16. My code went live Friday; my weekend went into maintenance mode without a status page.
+17. I deployed Friday and spent Saturday apologising to users by first name, from their tickets.
+18. The Friday deploy worked for everyone except the 12,000 people who tried to log in.
+19. I merged Friday because CI was green; production preferred red and redecorated the dashboard.
+20. I deployed Friday; production RSVP'd to my weekend, brought 3,000 users, and ate all the snacks.
+21. Shipping Friday is proposing to production in public: everyone claps, then it says no at dinner.
+22. My Friday deploy didn't break production; it introduced production to load, users, and consequences.
+23. I deployed Friday; production waited until I was in the shower, shampoo in my eyes, to page me.
+24. Friday deploy: staging said "perfect", production said "hold my traffic".
+25. I deployed Friday so it could bake over the weekend; by Saturday it had set the kitchen on fire, with me inside.
 
-## Gate — sliced by judge criterion (1-5 each, finalists only)
+## Gate — sliced by judge criterion (1-5 each, finalists + v1)
 
-| # | Humor | Originality | Recognisability | Concision | Weakest slice |
-|---|-------|-------------|-----------------|-----------|---------------|
-| 3 | 5 | 5 | 5 | 5 | none |
-| 4 | 5 | 5 | 3 | 4 | recognisability (flag rollout is insider) |
-| 5 | 5 | 3 | 5 | 4 | originality (stack-trace contrast is familiar) |
-| 9 | 4 | 4 | 5 | 4 | humor (wry, not a laugh) |
-| 20 | 4 | 4 | 4 | 5 | humor (clever, smaller punch) |
-| 22 | 4 | 5 | 4 | 5 | humor (metaphor lands soft) |
-| 2 | 4 | 3 | 5 | 3 | originality + concision |
-| 16 | 4 | 3 | 5 | 4 | originality |
+| Line | Humor | Originality | Recognisability | Concision | Weakest slice |
+|------|-------|-------------|-----------------|-----------|---------------|
+| v1 unpaid QA / 3 a.m. pager | 3 | 3 | 5 | 5 | humor+originality: abstract, stock pager |
+| 25 bake / kitchen fire | 5 | 5 | 4 | 4 | recognisability ("let it bake" is dev idiom) |
+| 11 one-line fix / 400-line log | 4 | 4 | 5 | 5 | humor: wry contrast, no scene |
+| 14 out-of-office promoted | 4 | 5 | 5 | 5 | humor: clever, dry, smaller laugh |
+| 23 shower / shampoo pager | 5 | 4 | 5 | 5 | originality: pager punch again, scene saves it |
+| 1 weekend shift never applied for | 4 | 4 | 5 | 5 | originality: shift metaphor is familiar |
+| 12 Monday rush / pajamas | 4 | 4 | 5 | 5 | humor: soft landing |
+| 15 confetti cannon in library | 4 | 5 | 3 | 5 | recognisability: no deploy consequence |
 
-All 22 pass slice 1 (single line, on subject) and the 140-char cap.
-#3 is the only finalist with no collapsed slice: the unpaid-QA twist is
-fresh (not a stock rollback/on-call line), anyone who has pushed before
-a weekend recognises it instantly, and the 3 a.m. pager is the concrete
-detail that lands the punch at the end.
+Head-to-head v2 (#25) vs v1, sliced in judge order:
+1. On subject: tie — both single lines about deploying Friday.
+2. Humor: v2 wins clearly. v1 states a concept; v2 stages a visual
+   escalation (bake -> kitchen fire -> trapped inside) with two beats.
+3. Originality: v2 wins clearly. No pager, no rollback, no ruined-
+   weekend stock phrasing; the bake/fire image is fresh in this field.
+4. Recognisability: v1 wins narrowly (pager is universal; "let it
+   bake over the weekend" needs the dev idiom, which deployers know).
+5. Concision: v1 wins narrowly (94 vs 112 chars, both well under cap;
+   length for its own sake does not count per the brief).
+
+Verdict: PASS — submit v2. The judge brief says find the first
+criterion where they differ and let it decide unless a later one
+differs by much more. First difference is humor (criterion 2), where
+v2 wins by a wide margin, and originality (3) confirms it. v1's only
+wins are the two lowest-weighted slices, both narrow. No slice of v2
+collapses (weakest is 4/5).
 
 ## 5-pass edit of the winner
 
-Draft: "Deploying code on a Friday afternoon turns your whole weekend
-into unpaid QA work, except the bug reports are delivered to you
-personally by a pager at three in the morning."
+Draft: "I deployed the feature on Friday afternoon so that it could
+bake over the weekend, but by Saturday morning it had set the whole
+kitchen on fire with me trapped inside it."
 
-1. Structure: setup (Friday deploy) -> twist (unpaid QA) -> punch (pager).
-2. Cuts (~25%+): "code on a", "afternoon", "whole", "work", "except",
-   "to you personally", "three in the morning" -> "3 a.m.".
-3. Clarity: "A Friday deploy" beats "Deploying code on a Friday".
-4. Voice: read aloud; the comma before "with" gives the punch its beat.
-5. Power: "delivered by 3 a.m. pager" ends on the concrete image.
+1. Structure: setup (deploy Friday, bake) -> escalation (kitchen
+   fire) -> personal punch (with me inside). Three beats, one line.
+2. Cuts (~25%): "the feature", "afternoon", "so that", "but",
+   "morning", "whole", "trapped", trailing "it" all cut.
+3. Clarity: "so it could bake" keeps the dev idiom intact; semicolon
+   separates setup from consequence.
+4. Voice: read aloud — comma before "with me inside" gives the last
+   beat its pause; ends on the trapped narrator, not the fire.
+5. Power: "set the kitchen on fire" is the strongest verb phrase;
+   "inside" is the final word and the joke's lock clicking shut.
 
-Final line (in main.py):
+Final line (112 characters, in main.py):
 
-A Friday deploy turns your weekend into unpaid QA, with bug reports delivered by 3 a.m. pager.
+I deployed Friday so it could bake over the weekend; by Saturday it had set the kitchen on fire, with me inside.

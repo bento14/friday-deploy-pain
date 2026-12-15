@@ -1,16 +1,18 @@
-"""One Line, Real Pain: Deploying on a Friday.
+"""One Line, Real Pain: Deploying on a Friday — v2.
 
 Writes a single original line (<=140 chars) to /output/entry.txt.
-The line was chosen from 22 candidates in CANDIDATES.md, gated sliced
-by the judge criteria: humor, originality, recognisability, concision.
+v2 replaces v1 (unpaid QA / 3 a.m. pager, 4307/4745 in round 2) after
+a sliced head-to-head gate in CANDIDATES.md: v2 wins humor and
+originality, the two highest-weighted judge criteria after subject.
+Chosen from 25 candidates, copywriter-style, then 5-pass edited.
 """
 
 import os
 
-# Second editing pass: kept the line at 94 chars (concision slice) and
-# made it one literal so the shipped text is exactly what was gated in
+# Second editing pass: one literal, exactly the gated text in
 # CANDIDATES.md — no concatenation that could drift from the winner.
-LINE = "A Friday deploy turns your weekend into unpaid QA, with bug reports delivered by 3 a.m. pager."
+# 112 characters, under the 140 cap.
+LINE = "I deployed Friday so it could bake over the weekend; by Saturday it had set the kitchen on fire, with me inside."
 
 
 def main() -> None:

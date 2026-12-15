@@ -9,15 +9,18 @@ Entry for the make.fun bounty
 one original funny line about deploying code on a Friday, capped at
 140 characters, judged on humor then originality.
 
-## The line
+## The line (v2)
 
-> A Friday deploy turns your weekend into unpaid QA, with bug reports delivered by 3 a.m. pager.
+> I deployed Friday so it could bake over the weekend; by Saturday it had set the kitchen on fire, with me inside.
 
-94 characters. Chosen from 22 candidates (see `CANDIDATES.md`) drafted
-copywriter-style — winners hide in 15-25, clarity over cleverness, one
-concrete twist — then gated sliced by the judge criteria (humor,
-originality, recognisability, concision) and put through a 5-pass edit
-cutting roughly 25% from the winning draft.
+112 characters. v2 replaces v1 ("unpaid QA ... 3 a.m. pager", ranked
+4307/4745 in blind round 2): chosen from 25 candidates (see
+`CANDIDATES.md`) drafted copywriter-style — winners hide in 15-25,
+clarity over cleverness, one concrete twist — then gated sliced by
+the judge criteria (humor, originality, recognisability, concision)
+head-to-head against v1 and put through a 5-pass edit. v2 wins the
+two highest-weighted slices after subject: a visual escalation
+(bake -> kitchen fire -> trapped inside) instead of the stock pager.
 
 ## Run
 
